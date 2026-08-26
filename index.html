@@ -1,1 +1,33 @@
-
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Perkalian</title>
+    <style>
+        /* Menghilangkan margin dan membuat body memenuhi 100% layar */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Mencegah munculnya scrollbar ganda */
+        }
+        /* Membuat iframe memenuhi seluruh area layar tanpa garis tepi */
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Memanggil URL target ke dalam iframe -->
+    <iframe src="https://rekap.tasikmalayakota.go.id/belajar" title="Belajar Perkalian" allowfullscreen>
+        <p>Browser Anda tidak mendukung iframe. Silakan kunjungi <a href="https://rekap.tasikmalayakota.go.id/belajar">langsung ke halaman ini</a>.</p>
+    </iframe>
+</body>
+</html>
